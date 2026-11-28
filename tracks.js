@@ -3,8 +3,8 @@
 window.ZLOMBIE_TRACKS = [
    {
     title: 'Zlombie - На Груди Авторитета',
-    url: 'https://rmswqjoqdadqosvvddrl.supabase.co/storage/v1/object/public/Zlombie/na_grudi_avtoriteta.mp3',
-    downloadUrl: 'https://rmswqjoqdadqosvvddrl.supabase.co/storage/v1/object/public/Zlombie/na_grudi_avtoriteta.mp3',
+    url: 'https://audio.zlombiemusic.org/na_grudi_avtoriteta.mp3',
+    downloadUrl: 'https://audio.zlombiemusic.org/na_grudi_avtoriteta.mp3',
     filename: 'Zlombie - На Груди Авторитета.mp3'
   },
    {
