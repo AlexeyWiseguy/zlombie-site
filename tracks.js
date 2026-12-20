@@ -1,6 +1,36 @@
 // Каталог заполняется настоящими треками после получения аудиофайлов.
 // Формат записи: { title: 'Название', url: 'audio/track.mp3' }
 window.ZLOMBIE_TRACKS = [
+    {
+    title: 'Zlombie - Bystrodolg Inc',
+    url: 'https://audio.zlombiemusic.org/Bystrodolg%20Inc.mp3',
+    filename: 'Zlombie - Bystrodolg Inc.mp3'
+  },
+  {
+    title: 'Zlombie - CombinersMustDie',
+    url: 'https://audio.zlombiemusic.org/CombinersMustDie.mp3',
+    filename: 'Zlombie - CombinersMustDie.mp3'
+  },
+  {
+    title: 'Zlombie - EsliSolncaVdrugNeStanet',
+    url: 'https://audio.zlombiemusic.org/EsliSolncaVdrugNeStanet.mp3',
+    filename: 'Zlombie - EsliSolncaVdrugNeStanet.mp3'
+  },
+  {
+    title: 'Zlombie - K-700',
+    url: 'https://audio.zlombiemusic.org/K-700.mp3',
+    filename: 'Zlombie - K-700.mp3'
+  },
+  {
+    title: 'Zlombie - TochkaNerazcrata',
+    url: 'https://audio.zlombiemusic.org/TochkaNerazcrata.mp3',
+    filename: 'Zlombie - TochkaNerazcrata.mp3'
+  },
+  {
+    title: 'Zlombie - TochkaNerazvrataSoul',
+    url: 'https://audio.zlombiemusic.org/TochkaNerazvrataSoul.mp3',
+    filename: 'Zlombie - TochkaNerazvrataSoul.mp3'
+  },
   {
     title: 'Zlombie - На Груди Авторитета',
     url: 'https://audio.zlombiemusic.org/na_grudi_avtoriteta.mp3',
