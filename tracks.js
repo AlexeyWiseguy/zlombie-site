@@ -23,7 +23,7 @@ window.ZLOMBIE_TRACKS = [
   },
   {
     title: 'Zlombie - Точка Неразврата',
-    url: 'https://audio.zlombiemusic.org/TochkaNerazcrata.mp3',
+    url: 'https://audio.zlombiemusic.org/TochkaNerazvrata.mp3',
     filename: 'Zlombie - Точка Неразврата.mp3'
   },
   {
