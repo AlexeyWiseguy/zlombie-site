@@ -2,19 +2,19 @@
 // Формат записи: { title: 'Название', url: 'audio/track.mp3' }
 window.ZLOMBIE_TRACKS = [
     {
-    title: 'Zlombie - Bystrodolg Inc',
+    title: 'Zlombie - Быстродолг Inc',
     url: 'https://audio.zlombiemusic.org/Bystrodolg%20Inc.mp3',
-    filename: 'Zlombie - Bystrodolg Inc.mp3'
+    filename: 'Zlombie - Быстродолг Inc.mp3'
   },
   {
-    title: 'Zlombie - CombinersMustDie',
+    title: 'Zlombie - Смерть Комбайнерам',
     url: 'https://audio.zlombiemusic.org/CombinersMustDie.mp3',
-    filename: 'Zlombie - CombinersMustDie.mp3'
+    filename: 'Zlombie - Смерть Комбайнерам.mp3'
   },
   {
-    title: 'Zlombie - EsliSolncaVdrugNeStanet',
+    title: 'Zlombie - Если Солнца Вдруг Не Станет',
     url: 'https://audio.zlombiemusic.org/EsliSolncaVdrugNeStanet.mp3',
-    filename: 'Zlombie - EsliSolncaVdrugNeStanet.mp3'
+    filename: 'Zlombie - Если Солнца Вдруг Не Станет.mp3'
   },
   {
     title: 'Zlombie - K-700',
@@ -22,14 +22,14 @@ window.ZLOMBIE_TRACKS = [
     filename: 'Zlombie - K-700.mp3'
   },
   {
-    title: 'Zlombie - TochkaNerazcrata',
+    title: 'Zlombie - Точка Неразврата',
     url: 'https://audio.zlombiemusic.org/TochkaNerazcrata.mp3',
-    filename: 'Zlombie - TochkaNerazcrata.mp3'
+    filename: 'Zlombie - Точка Неразврата.mp3'
   },
   {
-    title: 'Zlombie - TochkaNerazvrataSoul',
+    title: 'Zlombie - Точка Неразврата (Колхозный Соул)',
     url: 'https://audio.zlombiemusic.org/TochkaNerazvrataSoul.mp3',
-    filename: 'Zlombie - TochkaNerazvrataSoul.mp3'
+    filename: 'Zlombie - Точка Неразврата (Колхозный Соул).mp3'
   },
   {
     title: 'Zlombie - На Груди Авторитета',
