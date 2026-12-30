@@ -2,6 +2,11 @@
 // Формат записи: { title: 'Название', url: 'audio/track.mp3' }
 window.ZLOMBIE_TRACKS = [
     {
+    title: 'Zlombie - Елочка Выбрала Жизнь',
+    url: 'https://audio.zlombiemusic.org/elochka_vybrala_zhizn.mp3',
+    filename: 'Zlombie - Елочка Выбрала Жизнь.mp3'
+  },
+    {
     title: 'Zlombie - Быстродолг Inc',
     url: 'https://audio.zlombiemusic.org/Bystrodolg%20Inc.mp3',
     filename: 'Zlombie - Быстродолг Inc.mp3'
