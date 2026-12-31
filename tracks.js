@@ -3,6 +3,11 @@
 // Каталог треков
 window.ZLOMBIE_TRACKS = [
     {
+    title: 'Zlombie - Новогодняя Кочерга',
+    url: 'https://audio.zlombiemusic.org/novogodnyaa_kocherga.mp3',
+    filename: 'Zlombie - Новогодняя Кочерга.mp3'
+  },
+    {
     title: 'Zlombie - Елочка Выбрала Жизнь',
     url: 'https://audio.zlombiemusic.org/elochka_vybrala_zhizn.mp3',
     filename: 'Zlombie - Елочка Выбрала Жизнь.mp3'
